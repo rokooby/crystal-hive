@@ -2,3 +2,4 @@
 
 - 2024-10-04: style landing page
 - 2024-10-04: add .env.example
+- 2024-10-04: style landing page
