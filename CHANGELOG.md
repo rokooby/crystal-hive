@@ -5,3 +5,4 @@
 - 2024-10-04: style landing page
 - 2024-10-05: add initial project scaffold
 - 2024-10-06: fix royalty calculation
+- 2024-10-07: add pinata upload helper
