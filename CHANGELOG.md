@@ -8,3 +8,4 @@
 - 2024-10-07: add pinata upload helper
 - 2024-10-11: style landing page
 - 2024-10-11: fix royalty calculation
+- 2024-10-18: refactor contract for gas efficiency
