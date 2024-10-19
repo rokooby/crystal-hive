@@ -10,3 +10,4 @@
 - 2024-10-11: fix royalty calculation
 - 2024-10-18: refactor contract for gas efficiency
 - 2024-10-18: add pinata upload helper
+- 2024-10-19: update license headers
