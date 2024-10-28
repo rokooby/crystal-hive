@@ -12,3 +12,4 @@
 - 2024-10-18: add pinata upload helper
 - 2024-10-19: update license headers
 - 2024-10-19: refactor contract for gas efficiency
+- 2024-10-28: add frontend skeleton
