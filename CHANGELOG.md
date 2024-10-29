@@ -14,3 +14,4 @@
 - 2024-10-19: refactor contract for gas efficiency
 - 2024-10-28: add frontend skeleton
 - 2024-10-29: add events for tracking
+- 2024-10-29: wire up wallet connect
