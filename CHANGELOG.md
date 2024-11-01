@@ -17,3 +17,4 @@
 - 2024-10-29: wire up wallet connect
 - 2024-10-31: update contract compiler
 - 2024-10-31: fix royalty calculation
+- 2024-11-01: update README with setup instructions
