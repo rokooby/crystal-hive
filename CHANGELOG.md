@@ -18,3 +18,4 @@
 - 2024-10-31: update contract compiler
 - 2024-10-31: fix royalty calculation
 - 2024-11-01: update README with setup instructions
+- 2024-11-06: improve error handling in deploy script
