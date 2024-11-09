@@ -19,3 +19,4 @@
 - 2024-10-31: fix royalty calculation
 - 2024-11-01: update README with setup instructions
 - 2024-11-06: improve error handling in deploy script
+- 2024-11-09: add collection config
