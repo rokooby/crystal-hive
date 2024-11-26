@@ -22,3 +22,4 @@
 - 2024-11-09: add collection config
 - 2024-11-26: add security notes
 - 2024-11-26: add batch mint support
+- 2024-11-26: add security notes
