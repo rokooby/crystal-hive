@@ -27,3 +27,4 @@
 - 2024-11-29: add .env.example
 - 2024-11-29: add batch mint support
 - 2024-11-29: refactor contract for gas efficiency
+- 2024-12-01: add events for tracking
