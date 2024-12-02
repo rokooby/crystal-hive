@@ -29,3 +29,4 @@
 - 2024-11-29: refactor contract for gas efficiency
 - 2024-12-01: add events for tracking
 - 2024-12-01: update README with setup instructions
+- 2024-12-02: fix nonce handling in mint
