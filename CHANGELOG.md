@@ -30,3 +30,4 @@
 - 2024-12-01: add events for tracking
 - 2024-12-01: update README with setup instructions
 - 2024-12-02: fix nonce handling in mint
+- 2024-12-02: add tests for the allowlist
