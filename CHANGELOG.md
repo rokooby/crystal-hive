@@ -32,3 +32,4 @@
 - 2024-12-02: fix nonce handling in mint
 - 2024-12-02: add tests for the allowlist
 - 2024-12-04: document deployment steps
+- 2024-12-07: wire up wallet connect
