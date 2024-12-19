@@ -38,3 +38,4 @@
 - 2024-12-18: add batch mint support
 - 2024-12-18: reduce contract size
 - 2024-12-19: add .env.example
+- 2024-12-19: add whitelist merkle verification
