@@ -41,3 +41,4 @@
 - 2024-12-19: add whitelist merkle verification
 - 2024-12-19: add tests for the allowlist
 - 2024-12-21: add opensea metadata fields
+- 2025-01-24: style landing page
