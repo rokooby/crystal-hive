@@ -43,3 +43,4 @@
 - 2024-12-21: add opensea metadata fields
 - 2025-01-24: style landing page
 - 2025-01-26: add pinata upload helper
+- 2025-01-28: fix royalty calculation
