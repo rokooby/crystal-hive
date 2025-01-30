@@ -45,3 +45,4 @@
 - 2025-01-26: add pinata upload helper
 - 2025-01-28: fix royalty calculation
 - 2025-01-28: add collection config
+- 2025-01-30: update README with setup instructions
