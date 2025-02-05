@@ -48,3 +48,4 @@
 - 2025-01-30: update README with setup instructions
 - 2025-01-30: add metadata generation script
 - 2025-01-30: configure hardhat network
+- 2025-02-05: add pinata upload helper
