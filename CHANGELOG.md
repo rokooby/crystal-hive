@@ -50,3 +50,4 @@
 - 2025-01-30: configure hardhat network
 - 2025-02-05: add pinata upload helper
 - 2025-02-06: add tests for the allowlist
+- 2025-02-07: improve error handling in deploy script
