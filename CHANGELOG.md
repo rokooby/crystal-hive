@@ -53,3 +53,4 @@
 - 2025-02-07: improve error handling in deploy script
 - 2025-02-07: optimize tokenURI loop
 - 2025-02-07: add batch mint support
+- 2025-02-08: update contract compiler
