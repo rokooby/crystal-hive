@@ -54,3 +54,4 @@
 - 2025-02-07: optimize tokenURI loop
 - 2025-02-07: add batch mint support
 - 2025-02-08: update contract compiler
+- 2025-02-08: add opensea metadata fields
