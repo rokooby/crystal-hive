@@ -57,3 +57,4 @@
 - 2025-02-08: add opensea metadata fields
 - 2025-02-08: document deployment steps
 - 2025-02-10: clean up unused imports
+- 2025-02-10: reduce contract size
